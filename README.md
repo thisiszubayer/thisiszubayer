@@ -14,7 +14,7 @@ I am actively building foundational skills essential for industrial design, anal
 
 * **Engineering Design:** **CAD (Computer-Aided Design)** for Product Design, fundamental Process Modeling.
 * **Core Programming:** C, C++, and **Basic Web Development** (HTML, CSS, JavaScript).
-* **Simulation & Logic:** Unity Game Engine
+* **Simulation & Logic:** Unity and Godot Game Engines, Arduino
 
 ### Project Showcase: Guessing Cricket
 
