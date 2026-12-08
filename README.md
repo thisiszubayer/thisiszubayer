@@ -16,12 +16,6 @@ I am actively building foundational skills essential for industrial design, anal
 * **Core Programming:** C, C++, and **Basic Web Development** (HTML, CSS, JavaScript).
 * **Simulation & Logic:** Unity and Godot Game Engines, Arduino
 
-### Project Showcase: Guessing Cricket
-
-My project, **Guessing Cricket**, serves as an excellent demonstration of my ability to build structured logic and self-contained systems—skills directly applicable to IPE modeling and automation.
-
-[![View Guessing Cricket](https://img.shields.io/badge/View%20Project-0077B6?style=for-the-badge&logo=gamefaqs&logoColor=white)](https://thisiszubayer.github.io/guessingcricket)
-
 ---
 
 ## 🌐 Let's Connect
